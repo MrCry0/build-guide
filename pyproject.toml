@@ -18,7 +18,7 @@ dependencies = [
   "markupsafe==3.0.3",
   "packaging==26.0",
   "pygments==2.19.2",
-  "requests==2.32.5",
+  "requests==2.33.0",
   "setuptools==80.10.2",
   "six==1.17.0",
   "snowballstemmer==3.0.1",
@@ -37,5 +37,5 @@ dependencies = [
   "sphinxcontrib-serializinghtml==2.0.0",
   "sphinxcontrib-video==0.4.2",
   "tomli==2.4.0",
-  "urllib3==2.6.3",
+  "urllib3==2.7.0",
 ]
