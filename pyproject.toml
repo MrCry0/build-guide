@@ -17,7 +17,7 @@ dependencies = [
   "linuxdoc==20240924",
   "markupsafe==3.0.3",
   "packaging==26.0",
-  "pygments==2.19.2",
+  "pygments==2.20.0",
   "requests==2.32.5",
   "setuptools==80.10.2",
   "six==1.17.0",
